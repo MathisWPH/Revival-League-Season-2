@@ -1,6 +1,6 @@
 {
 	"Name": "RDL S2",
-	"Version": 1798748247,
+	"Version": 1798749365,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "CROSS PING BALANCING\n\nThe following perks are general banned:\nBlood Echo\nHex: Ruin\nScourge Hook: Monstrous Shrine\nScourge Hook: Weeping Wounds\nSloppy Butcher\n\nAdditionally, every ADD-ON that inflicts HAEMORRHAGE is BANNED. (List on Discord)",
 	"Tiers": [
@@ -261,7 +261,6 @@
 				"118",
 				"121",
 				"127",
-				"314",
 				"36"
 			],
 			"KillerIndvPerkBans": [
@@ -323,7 +322,6 @@
 				"118",
 				"121",
 				"127",
-				"314",
 				"36"
 			],
 			"KillerIndvPerkBans": [],
